@@ -6,7 +6,7 @@ public class StudentManager {
     // Add Student
     public void addStudent(Student s) {
         students.add(s);
-        System.out.println("Student registered successfully ✔");
+        System.out.println("Student registered successfully ");
     }
 
     // Show All Students
@@ -26,7 +26,7 @@ public class StudentManager {
         boolean removed = students.removeIf(s -> s.id == id);
 
         if (removed) {
-            System.out.println("Student deleted successfully ✔");
+            System.out.println("Student deleted successfully ");
         } else {
             System.out.println("Student not found ");
         }
@@ -57,7 +57,7 @@ public class StudentManager {
                 s.name = newName;
                 s.age = newAge;
                 found = true;
-                System.out.println("Student updated successfully ✔");
+                System.out.println("Student updated successfully ");
             }
         }
 
